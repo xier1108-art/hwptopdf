@@ -69,6 +69,16 @@ def _check_extension_installed() -> None:
         )
 
 
+def check_setup() -> None:
+    """변환에 필요한 LibreOffice와 HWP 확장이 설치돼 있는지 확인한다.
+
+    없으면 ConversionSetupError — 변환을 시작하기 전에 메인 스레드에서 호출해서
+    사용자에게 바로 알려준다.
+    """
+    find_soffice()
+    _check_extension_installed()
+
+
 class HwpConverter:
     """워커 스레드마다 하나씩 생성해서 사용한다."""
 
