@@ -33,7 +33,7 @@ python setup\install_libreoffice_extension.py
 ### 2. 프로그램 실행
 
 - **[Releases](../../releases)에서 `HWPtoPDF.exe`를 받아 바로 실행** — 파이썬 설치 불필요.
-- 또는 소스로 직접 실행:
+- 또는 소스로 직접 실행 (Python 3.11 이상):
   ```powershell
   pip install -r requirements.txt
   python main.py
